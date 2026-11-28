@@ -8,7 +8,7 @@
 - 🌱 正在努力学习Java、Kubernetes
 - 📫 联系方式: zq2599@gmail.com
 - 😄 现居住地: 深圳
-- 👯 过往经历: 华为、腾讯、阿里
+- 👯 过往经历: 华为、腾讯、阿里、金蝶、商汤、字节
 
 ### 作品传送门
 1. [Java系列](https://xinchen.blog.csdn.net/article/details/105068742)

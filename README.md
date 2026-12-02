@@ -1,7 +1,9 @@
-[![Blog Badge](https://img.shields.io/badge/blog-350w%20pageview-brightgreen)](https://blog.csdn.net/boling_cavalry) 
+[![Blog Badge](https://img.shields.io/badge/blog-480w%20pageview-brightgreen)](https://blog.csdn.net/boling_cavalry) 
 [![Mail Badge](https://img.shields.io/badge/-zq2599@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:zq2599@gmail.com)](mailto:zq2599@gmail.com)
 [![](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=ffffff)](https://www.java.com/)
-<img align="right" alt="GIF" src="https://raw.githubusercontent.com/haoruilee/haoruilee/master/pic/pusheencode.gif" />
+[![blog_demos Stars](https://img.shields.io/github/stars/zq2599/blog_demos?label=blog_demos%20Stars&style=flat-square&logo=github)](https://github.com/zq2599/blog_demos)
+[![Followers](https://img.shields.io/github/followers/zq2599?label=Followers&style=flat-square&logo=github)](https://github.com/zq2599?tab=followers)
+
 ### 关于程序员欣宸
 
 - 🔭 正在维护的开源项目 [欣宸的原创博客汇总和代码](https://github.com/zq2599/blog_demos)
@@ -18,20 +20,10 @@
 5. [数据库+中间件系列](https://xinchen.blog.csdn.net/article/details/105086850)
 6. [DevOps系列](https://xinchen.blog.csdn.net/article/details/105086920)
 
+### GitHub 数据
 
-
-![willzhao's github stats](https://github-readme-stats.vercel.app/api?username=zq2599&show_icons=true&theme=dracula)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zq2599&layout=compact&hide=HTML)](https://github.com/zq2599/blog_demos)
-
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=zq2599&repo=blog_demos)](https://github.com/zq2599/blog_demos)
-
-<p align="left"> 
-  访问量（始于2021年09月12日）<br><br>
-  <img src="https://profile-counter.glitch.me/zq2599/count.svg" />
-  <br>
-</p>
+![Most Used Languages](./assets/top-langs.svg)
 
 ### 星图（原创博客汇总）
 
-[![Stargazers over time](https://starchart.cc/zq2599/blog_demos.svg)](https://starchart.cc/zq2599/blog_demos)
+[![Stargazers over time](https://api.star-history.com/svg?repos=zq2599/blog_demos&type=Date)](https://star-history.com/#zq2599/blog_demos&Date)
